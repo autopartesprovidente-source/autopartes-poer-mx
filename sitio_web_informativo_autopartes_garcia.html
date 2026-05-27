@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autopartes Power MX | Motores y Transmisiones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: #0d0d0d;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)), url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 4rem;
+      color: #ff0000;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      text-shadow: 0 0 20px rgba(255,0,0,.5);
+    }
+
+    header p {
+      max-width: 850px;
+      font-size: 1.3rem;
+      line-height: 1.8;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      background: #ff0000;
+      color: white;
+      text-decoration: none;
+      padding: 16px 35px;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: .3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: white;
+      color: black;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 90px 10%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 60px;
+      color: #ff0000;
+      text-transform: uppercase;
+      font-weight: 800;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #171717;
+      padding: 35px;
+      border-radius: 20px;
+      transition: .3s;
+      border: 1px solid rgba(255,255,255,.08);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(255,0,0,.2);
+    }
+
+    .card h3 {
+      color: #ff0000;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    .about-text p {
+      line-height: 1.9;
+      margin-bottom: 20px;
+      color: #d4d4d4;
+    }
+
+    .stats {
+      background: #111;
+      text-align: center;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .stat {
+      background: #1a1a1a;
+      padding: 40px;
+      border-radius: 20px;
+    }
+
+    .stat h2 {
+      color: #ff0000;
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      text-align: center;
+      background: linear-gradient(135deg, #1a1a1a, #0d0d0d);
+    }
+
+    .contact p {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.8;
+      margin-bottom: 30px;
+      color: #d4d4d4;
+    }
+
+    footer {
+      background: black;
+      text-align: center;
+      padding: 30px;
+      color: #aaa;
+      border-top: 1px solid rgba(255,255,255,.08);
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #25d366;
+      color: white;
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 2rem;
+      text-decoration: none;
+      box-shadow: 0 0 20px rgba(0,0,0,.5);
+      z-index: 1000;
+    }
+
+    @media(max-width:768px){
+      header h1 {
+        font-size: 2.5rem;
+      }
+
+      header p {
+        font-size: 1rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Autopartes Power MX</h1>
+  <p>
+    Especialistas en motores y transmisiones con envíos a todo México. Más de una década ofreciendo calidad, confianza y atención personalizada para talleres, mecánicos y clientes particulares.
+  </p>
+  <a href="https://wa.me/528128931354" class="btn" target="_blank">Cotizar por WhatsApp</a>
+</header>
+
+<section>
+  <h2 class="section-title">¿Por qué elegirnos?</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Calidad Garantizada</h3>
+      <p>Motores y transmisiones revisados cuidadosamente para asegurar excelente funcionamiento y durabilidad.</p>
+    </div>
+
+    <div class="card">
+      <h3>Envíos Seguros</h3>
+      <p>Trabajamos con paqueterías confiables para entregar tu mercancía protegida y en tiempo.</p>
+    </div>
+
+    <div class="card">
+      <h3>Atención Rápida</h3>
+      <p>Respondemos cotizaciones y dudas rápidamente por WhatsApp para agilizar tu compra.</p>
+    </div>
+
+    <div class="card">
+      <h3>Experiencia Real</h3>
+      <p>Años trabajando con clientes de toda la República Mexicana respaldan nuestro servicio.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <img src="https://images.unsplash.com/photo-1613214150384-a24eb83f727b?q=80&w=1200&auto=format&fit=crop" alt="Motores y transmisiones">
+
+  <div class="about-text">
+    <h2 class="section-title" style="text-align:left; margin-bottom:30px;">Sobre Nosotros</h2>
+
+    <p>
+      En Autopartes Power MX nos dedicamos a ofrecer motores y transmisiones para múltiples marcas y modelos.
+    </p>
+
+    <p>
+      Nuestro compromiso es brindar atención honesta, piezas confiables y seguimiento personalizado durante todo el proceso de compra.
+    </p>
+
+    <p>
+      Cada envío es preparado cuidadosamente para garantizar que llegue seguro a cualquier parte de México.
+    </p>
+
+    <a href="https://wa.me/528128931354" class="btn" target="_blank">Hablar con un asesor</a>
+  </div>
+</section>
+
+<section class="stats">
+  <h2 class="section-title">Nuestra Experiencia</h2>
+
+  <div class="stat-grid">
+    <div class="stat">
+      <h2>+10</h2>
+      <p>Años de experiencia</p>
+    </div>
+
+    <div class="stat">
+      <h2>100%</h2>
+      <p>Envíos a todo México</p>
+    </div>
+
+    <div class="stat">
+      <h2>6 Meses</h2>
+      <p>Garantía y satisfacción</p>
+    </div>
+
+    <div class="stat">
+      <h2>3-5</h2>
+      <p>Días hábiles de entrega</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Proceso de Compra</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>1. Cotización</h3>
+      <p>Envíanos el modelo de tu vehículo y te ayudamos a localizar la pieza correcta.</p>
+    </div>
+
+    <div class="card">
+      <h3>2. Confirmación</h3>
+      <p>Confirmamos disponibilidad y detalles del envío para asegurar compatibilidad.</p>
+    </div>
+
+    <div class="card">
+      <h3>3. Preparación</h3>
+      <p>Empacamos cuidadosamente el motor o transmisión para un traslado seguro.</p>
+    </div>
+
+    <div class="card">
+      <h3>4. Entrega</h3>
+      <p>Recibes guía de rastreo para seguir tu pedido hasta la entrega.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2 class="section-title">Contáctanos</h2>
+
+  <p>
+    Estamos listos para ayudarte a encontrar el motor o transmisión que necesitas. Atención rápida por WhatsApp y asesoría personalizada.
+  </p>
+
+  <a href="https://wa.me/528128931354" class="btn" target="_blank">Enviar mensaje</a>
+</section>
+
+<footer>
+  <p>© 2026 Autopartes Power MX | Motores y Transmisiones</p>
+</footer>
+
+<a href="https://wa.me/528128931354" class="whatsapp" target="_blank">💬</a>
+
+</body>
+</html>
